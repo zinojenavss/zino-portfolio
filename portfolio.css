@@ -239,87 +239,22 @@ body {
     color: #ffffff;
 }
 
-@media (max-width: 600px) {
-    .project-links a {
-        padding: 11px 16px;
-        font-size: 13px;
-    }
-}
-
-
-@media (max-width: 600px) {
-    .Projects {
-        padding: 40px 5%;
-    }
-
-    .project-card {
-        padding: 22px;
-    }
-
-    .project-card h2 {
-        font-size: 20px;
-    }
-}
-
-
-@media (max-width: 700px) {
-
-    .form {
-        justify-content: center;
-        text-align: center;
-        padding: 20px;
-    }
-
-    .form img {
-        width: 90px;
-        height: 110px;
-    }
-
-    .profile-info h1:first-child {
-        font-size: 19px;
-    }
-
-    .form a:first-of-type {
-        margin-left: 0;
-    }
-
-    .form a {
-        margin: 5px 8px;
-        font-size: 13px;
-    }
-
-    .About,
-    .Projects,
-    .Skills,
-    .Contact {
-        width: 94%;
-        padding: 22px;
-        margin: 20px auto;
-    }
-
-    .About h1,
-    .Projects h1,
-    .Skills h1,
-    .Contact h1 {
-        font-size: 23px;
-    }
-}
 @media (max-width: 700px) {
 
     .form {
         display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
+        justify-content: space-between;
         align-items: center;
-        justify-content: flex-start;
-        gap: 10px;
+        gap: 8px;
         padding: 12px 8px;
         overflow-x: auto;
     }
 
     .form img {
-        width: 55px;
-        height: 65px;
+        width: 50px;
+        height: 60px;
         flex-shrink: 0;
     }
 
@@ -328,12 +263,12 @@ body {
     }
 
     .profile-info h1:first-child {
-        font-size: 13px;
+        font-size: 12px;
         white-space: nowrap;
     }
 
     .profile-info h1:last-child {
-        font-size: 10px;
+        font-size: 9px;
         letter-spacing: 1px;
     }
 
@@ -364,33 +299,3 @@ body {
         font-size: 23px;
     }
 }
-
-    .form a:first-of-type {
-        margin-left: 0;
-    }
-
-    .About,
-    .Projects,
-    .Skills,
-    .Contact {
-        width: 94%;
-        padding: 22px;
-        margin: 20px auto;
-    }
-
-    .About h1,
-    .Projects h1,
-    .Skills h1,
-    .Contact h1 {
-        font-size: 23px;
-    }
-
-    .form a {
-        margin: 0;
-        white-space: nowrap;
-        font-size: 13px;
-    }
-
-    .form a:first-of-type {
-        margin-left: 0;
-    }
