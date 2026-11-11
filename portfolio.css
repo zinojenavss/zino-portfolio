@@ -305,13 +305,46 @@ body {
     }
 }
 @media (max-width: 700px) {
+
     .form {
         display: flex;
-        flex-direction: row;
-        justify-content: center;
+        flex-direction: column;
         align-items: center;
-        gap: 12px;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+        gap: 15px;
     }
+
+    .profile-info {
+        align-items: center;
+    }
+
+    .form a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .form a:first-of-type {
+        margin-left: 0;
+    }
+
+    .About,
+    .Projects,
+    .Skills,
+    .Contact {
+        width: 94%;
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    .About h1,
+    .Projects h1,
+    .Skills h1,
+    .Contact h1 {
+        font-size: 23px;
+    }
+}
 
     .form a {
         margin: 0;
